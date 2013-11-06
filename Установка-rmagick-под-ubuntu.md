@@ -1,6 +1,7 @@
 Пришлось помучиться с установкой на серверах. Вот какие шаги я предпринял:
 
 * `sudo apt-get update`
+
 `sudo apt-get install imagemagick --fix-missing`
 
 Источник - https://help.ubuntu.com/community/ImageMagick
