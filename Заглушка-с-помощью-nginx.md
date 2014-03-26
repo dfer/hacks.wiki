@@ -2,6 +2,7 @@
 
 <pre><code>server {
         listen 80;
+        server_name logist.mobi;
         location / {
                 rewrite ^.*$ /work.html;
         }
