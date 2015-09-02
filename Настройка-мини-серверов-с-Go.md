@@ -1,0 +1,10 @@
+dpkg-reconfigure tzdata
+sudo apt-get install htop mc
+cd /usr/local
+wget https://storage.googleapis.com/golang/go1.5.linux-amd64.tar.gz
+tar -xzf go1.5.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
+nano /etc/profile
+# Добавляем в файл строку
+export PATH=$PATH:/usr/local/go/bin
+go version
