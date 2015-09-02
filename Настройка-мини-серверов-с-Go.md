@@ -28,5 +28,9 @@
 
 Создаем копию репозитория
 
-`https://serangu@bitbucket.org/serangu/odn_payment.git`
+`https://serangu@bitbucket.org/serangu/<repo name>.git`
+
+`cd <repo name>`
+
+`go run hello.go`
 
