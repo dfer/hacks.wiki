@@ -17,3 +17,11 @@
 `export PATH=$PATH:/usr/local/go/bin`
 
 `go version`
+
+Установим git
+
+`sudo apt-get install git`
+
+`git config --global user.name "Alexei Zhuravlev"`
+
+`git config --global user.email "serangu@yandex.ru"`
