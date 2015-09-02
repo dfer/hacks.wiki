@@ -34,3 +34,14 @@
 
 `go run hello.go`
 
+Ниже показано как установить пакеты необходимые определенной программе(проверить надо ли добавлять путь к GOPATH в файл с путями!):
+
+`export GOPATH=/usr/local/go/gopath`
+
+`go get github.com/julienschmidt/httprouter`
+
+`go get gopkg.in/redis.v3`
+
+Запуск программы в виде демона:
+
+`nohup ./myfile &`
