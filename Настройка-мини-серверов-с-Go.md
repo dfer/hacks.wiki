@@ -25,3 +25,8 @@
 `git config --global user.name "Alexei Zhuravlev"`
 
 `git config --global user.email "serangu@yandex.ru"`
+
+Создаем копию репозитория
+
+`https://serangu@bitbucket.org/serangu/odn_payment.git`
+
