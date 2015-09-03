@@ -61,3 +61,24 @@
 Start SSDB as daemon
 
 `./ssdb-server -d ssdb.conf`
+
+Конфигурация SSDB для 512Mb:
+
+    # in MB                
+    cache_size: 64        
+    # in KB                
+    block_size: 32         
+    # in MB                
+    write_buffer_size: 4  
+    # in MB                
+    compaction_speed: 1000 
+    # yes|no               
+    compression: no
+
+Формула для вычисления потребления памяти без сжатия: 
+
+`cache_size + write_buffer_size * 66 + 32`
+
+Формула для вычисления потребления памяти с сжатием:
+
+`cache_size + 10 * write_buffer_size * 66 + 32`       
