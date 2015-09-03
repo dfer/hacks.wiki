@@ -1,6 +1,6 @@
 `dpkg-reconfigure tzdata`
 
-`sudo apt-get install htop mc`
+`sudo apt-get install htop mc make`
 
 `cd /usr/local`
 
@@ -47,3 +47,6 @@
 Запуск программы в виде демона:
 
 `nohup ./myfile &`
+
+Установка SSDB:
+
