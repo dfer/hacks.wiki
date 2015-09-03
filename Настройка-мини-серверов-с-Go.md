@@ -1,6 +1,6 @@
 `dpkg-reconfigure tzdata`
 
-`sudo apt-get install htop mc make`
+`sudo apt-get install htop mc make g++`
 
 `cd /usr/local`
 
@@ -50,3 +50,10 @@
 
 Установка SSDB:
 
+`wget --no-check-certificate https://github.com/ideawu/ssdb/archive/master.zip`
+
+`unzip master`
+
+`cd ssdb-master`
+
+`make`
