@@ -16,9 +16,8 @@
 
 Добавляем в файл 2 строки:
 
-`export PATH=$PATH:/usr/local/go/bin`
-
-`export GOPATH=/usr/local/go/gopath`
+    export PATH=$PATH:/usr/local/go/bin
+    export GOPATH=/usr/local/go/gopath
 
 `go version`
 
@@ -48,7 +47,7 @@
 
 `nohup ./myfile &`
 
-Установка SSDB:
+### Установка SSDB:
 
 `wget --no-check-certificate https://github.com/ideawu/ssdb/archive/master.zip`
 
@@ -83,7 +82,7 @@ Start SSDB as daemon
 
 `cache_size + 10 * write_buffer_size * 66 + 32`
 
-Установка Redis:
+### Установка Redis:
 
     wget http://download.redis.io/releases/redis-3.0.3.tar.gz
     tar xzf redis-3.0.3.tar.gz
