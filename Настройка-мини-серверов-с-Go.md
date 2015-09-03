@@ -90,3 +90,4 @@ Start SSDB as daemon
     mv redis-3.0.3 redis
     cd redis
     make
+    make test
