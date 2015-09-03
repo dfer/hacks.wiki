@@ -81,4 +81,12 @@ Start SSDB as daemon
 
 Формула для вычисления потребления памяти с сжатием:
 
-`cache_size + 10 * write_buffer_size * 66 + 32`       
+`cache_size + 10 * write_buffer_size * 66 + 32`
+
+Установка Redis:
+
+    wget http://download.redis.io/releases/redis-3.0.3.tar.gz
+    tar xzf redis-3.0.3.tar.gz
+    mv redis-3.0.3 redis
+    cd redis
+    make
