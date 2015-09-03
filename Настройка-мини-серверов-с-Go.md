@@ -57,3 +57,7 @@
 `cd ssdb-master`
 
 `make`
+
+Start SSDB as daemon
+
+`./ssdb-server -d ssdb.conf`
