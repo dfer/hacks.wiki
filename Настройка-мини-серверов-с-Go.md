@@ -10,11 +10,15 @@
 
 `export PATH=$PATH:/usr/local/go/bin`
 
+`export GOPATH=/usr/local/go/gopath`
+
 `nano /etc/profile`
 
-Добавляем в файл строку:
+Добавляем в файл 2 строки:
 
 `export PATH=$PATH:/usr/local/go/bin`
+
+`export GOPATH=/usr/local/go/gopath`
 
 `go version`
 
@@ -35,8 +39,6 @@
 `go run hello.go`
 
 Ниже показано как установить пакеты необходимые определенной программе(проверить надо ли добавлять путь к GOPATH в файл с путями!):
-
-`export GOPATH=/usr/local/go/gopath`
 
 `go get github.com/julienschmidt/httprouter`
 
