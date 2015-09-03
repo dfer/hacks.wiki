@@ -1,6 +1,6 @@
 `dpkg-reconfigure tzdata`
 
-`sudo apt-get install htop mc make g++`
+`sudo apt-get install htop mc make g++ tcl8.5`
 
 `cd /usr/local`
 
