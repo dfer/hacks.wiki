@@ -4,9 +4,9 @@
 
 `cd /usr/local`
 
-`wget https://storage.googleapis.com/golang/go1.5.linux-amd64.tar.gz`
+`wget https://storage.googleapis.com/golang/go1.5.1.linux-amd64.tar.gz`
 
-`tar -xzf go1.5.linux-amd64.tar.gz`
+`tar -xzf go1.5.1.linux-amd64.tar.gz`
 
 `export PATH=$PATH:/usr/local/go/bin`
 
