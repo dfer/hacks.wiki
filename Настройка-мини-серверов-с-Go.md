@@ -47,6 +47,8 @@
 
 `nohup ./myfile &`
 
+`sudo chmod +x scan3`
+
 ### Установка SSDB:
 
 `wget --no-check-certificate https://github.com/ideawu/ssdb/archive/master.zip`
