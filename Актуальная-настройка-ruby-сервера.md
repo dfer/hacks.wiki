@@ -1,3 +1,6 @@
+    sudo apt-get update
+    sudo apt-get upgrade
+
 `dpkg-reconfigure tzdata`
 
 `sudo apt-get -y install htop mc tcl8.5`
