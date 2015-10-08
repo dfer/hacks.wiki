@@ -12,3 +12,7 @@
 
 `mv ruby-2.2.3 ruby`
 
+    cd ruby
+    ./configure --prefix=/usr/local
+    make
+    make install
