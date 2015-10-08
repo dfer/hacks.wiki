@@ -3,7 +3,7 @@
 
 `dpkg-reconfigure tzdata`
 
-`sudo apt-get -y install htop mc gcc tcl8.5`
+`sudo apt-get -y install htop mc make gcc tcl8.5`
 
 `apt-get -y install build-essential zlib1g-dev libssl-dev libreadline6-dev libyaml-dev`
 
