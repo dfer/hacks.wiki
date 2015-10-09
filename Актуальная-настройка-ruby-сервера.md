@@ -13,8 +13,7 @@
 
 `tar -xvzf ruby-2.2.3.tar.gz`
 
-`mv ruby-2.2.3 ruby`
-
+    mv ruby-2.2.3 ruby
     cd ruby
     ./configure --prefix=/usr/local
     make
