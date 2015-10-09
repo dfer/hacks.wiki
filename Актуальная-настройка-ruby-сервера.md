@@ -7,12 +7,9 @@
 
 `apt-get -y install build-essential zlib1g-dev libssl-dev libreadline6-dev libyaml-dev`
 
-`cd /usr/local`
-
-`wget http://cache.ruby-lang.org/pub/ruby/2.2/ruby-2.2.3.tar.gz`
-
-`tar -xvzf ruby-2.2.3.tar.gz`
-
+    cd /usr/local
+    wget http://cache.ruby-lang.org/pub/ruby/2.2/ruby-2.2.3.tar.gz
+    tar -xvzf ruby-2.2.3.tar.gz
     mv ruby-2.2.3 ruby
     cd ruby
     ./configure --prefix=/usr/local
