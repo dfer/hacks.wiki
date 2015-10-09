@@ -16,3 +16,9 @@
     make install
 
 ### Устанавливаем Redis
+    wget http://download.redis.io/releases/redis-3.0.4.tar.gz
+    tar xzf redis-3.0.4.tar.gz
+    mv redis-3.0.4 redis
+    cd redis
+    make
+    make test
