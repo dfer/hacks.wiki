@@ -32,6 +32,6 @@
 ### Ставим необходимые gems
 При установке руби уже будут установлены rubygems и некоторые gems. Нам необходимо доустановить необходимые:
 
-* thin
-* sinatra
-* 
+Установка без документации --no-rdoc --no-ri
+
+    gem install thin sinatra redis --no-rdoc --no-ri
