@@ -25,6 +25,6 @@
     make test
 
 ### Создаем папку под проект и копируем необходимые файлы
-   cd ..
-   mkdir <project_name>
-   cd <project_name>
+    cd ..
+    mkdir <project_name>
+    cd <project_name>
