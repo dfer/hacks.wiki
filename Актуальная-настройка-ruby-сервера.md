@@ -11,7 +11,7 @@
     tar -xvzf ruby-2.2.3.tar.gz
     mv ruby-2.2.3 ruby
     cd ruby
-    ./configure --prefix=/usr/local
+    ./configure --prefix=/usr/local --disable-install-doc --disable-install-rdoc --disable-install-capi
     make
     make install
 
