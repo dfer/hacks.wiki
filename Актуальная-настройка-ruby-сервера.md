@@ -4,8 +4,7 @@
     dpkg-reconfigure tzdata
     Установка одной командой
     timedatectl set-timezone Europe/Moscow
-    sudo apt-get -y install htop mc make gcc tcl8.5
-    sudo apt-get -y install build-essential zlib1g-dev libssl-dev libreadline6-dev libyaml-dev
+    sudo apt-get -y install htop mc make gcc tcl8.5 build-essential zlib1g-dev libssl-dev libreadline6-dev libyaml-dev
 
 ### Устанавливаем Ruby
     cd /usr/local
