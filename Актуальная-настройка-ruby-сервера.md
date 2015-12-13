@@ -1,6 +1,5 @@
 ### Подготовка к установке
-    sudo apt-get update
-    sudo apt-get upgrade
+    sudo apt-get update && sudo apt-get upgrade
     Интерактивная установка
     dpkg-reconfigure tzdata
     Установка одной командой
