@@ -21,6 +21,8 @@
     # Мы может автоматизировать это двумя следующими командами
     echo 'export PATH=$PATH:/usr/local/go/bin' >> /etc/profile
     echo 'export GOPATH=/usr/local/go/gopath' >> /etc/profile
+    # Вариант в одну строку
+    echo $'export PATH=$PATH:/usr/local/go/bin\nexport GOPATH=/usr/local/go/gopath' >> /etc/profile
 
 `go version`
 
