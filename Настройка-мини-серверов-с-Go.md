@@ -18,6 +18,9 @@
 
     export PATH=$PATH:/usr/local/go/bin
     export GOPATH=/usr/local/go/gopath
+    # Мы может автоматизировать это двумя следующими командами
+    echo 'export PATH=$PATH:/usr/local/go/bin' >> /etc/profile
+    echo 'export GOPATH=/usr/local/go/gopath' >> /etc/profile
 
 `go version`
 
