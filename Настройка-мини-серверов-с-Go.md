@@ -97,3 +97,8 @@ Start SSDB as daemon
     cd redis
     make
     make test
+
+### Рекурсивная замена текста в файле в linux
+    sed -i 's/127.0.0.1/1.0.0.127/g' /usr/local/ssdb-master/ssdb.conf
+
+Меняем 127.0.0.1 на 1.0.0.127 в файле /usr/local/ssdb-master/ssdb.conf
