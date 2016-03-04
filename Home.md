@@ -2,6 +2,7 @@
 
 Здесь представлены решения проблем, которые возникали при разработке и администрировании!
 
+[Полное удаление Nginx на Ubuntu](https://github.com/dfer/hacks/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5-%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-Nginx-%D0%BD%D0%B0-Ubuntu)
 [Актуальная настройка ruby сервера](https://github.com/dfer/hacks/wiki/%D0%90%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-ruby-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
 
 [Настройка-мини-серверов-с-Go](https://github.com/dfer/hacks/wiki/Настройка-мини-серверов-с-Go)
