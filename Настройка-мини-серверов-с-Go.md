@@ -46,6 +46,8 @@
 
 `go get github.com/julienschmidt/httprouter`
 
+`go get gitlab.com/serangu/hydra`
+
 `go get gopkg.in/redis.v3`
 
 Запуск программы в виде демона:
