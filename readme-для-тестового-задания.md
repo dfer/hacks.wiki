@@ -80,7 +80,7 @@
     pet.name = 'Tuzik'
     pet.api_add
 
-    # 4. Обновление данных об объекте на сервре
+    # 4. Обновление данных об объекте на сервере
     # PUT /pet
     pet = PetStore::Pet.new(123)
     pet.name = 'New name'
@@ -92,7 +92,7 @@
     array = pet.api_find_by_status('sold')
     array.each do |pet_json|
         pet_from_server = PetStore::Pet.new
-        pet_from_server.api_read_json(pet_json)
+        pet_from_server.read_json(pet_json)
     end
 
     # 6. Обновление объекта на сервере. Под обновление понимается изменение имени и статуса
