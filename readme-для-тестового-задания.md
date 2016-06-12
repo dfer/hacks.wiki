@@ -37,7 +37,7 @@
     pet = PetStore::Pet.new(12345678)
     pet.name = 'Pupsik'
     # Статус - необязательный параметр
-    pet.status = 'available'
+    pet.status_set('available')
     
     # Три варианта установки категории
     # Напомню, что категории может не быть, либо быть одна
