@@ -22,6 +22,7 @@
 
 ## Запуск тестов
     cd petstore
+    run rspec --init
     rspec spec/petstore_spec.rb
 
 ## Примеры использования
