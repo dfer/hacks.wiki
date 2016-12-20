@@ -8,9 +8,9 @@
 
 ### Устанавливаем Ruby
     cd /usr/local
-    wget http://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.1.tar.gz
-    tar -xvzf ruby-2.3.1.tar.gz
-    mv ruby-2.3.1 ruby
+    wget http://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.3.tar.gz
+    tar -xvzf ruby-2.3.3.tar.gz
+    mv ruby-2.3.3 ruby
     cd ruby
     ./configure --prefix=/usr/local --disable-install-doc --disable-install-rdoc --disable-install-capi
     make
